@@ -26,30 +26,30 @@
       }
     },
     "ios": {
-      "tag": "ios-v2.1.5+1155-unsigned",
-      "version": "2.1.5",
-      "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/tag/ios-v2.1.5+1155-unsigned",
+      "tag": "ios-v2.2.0+1158-unsigned",
+      "version": "2.2.0",
+      "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/tag/ios-v2.2.0+1158-unsigned",
       "signing": "unsigned",
-      "runId": "45705529031",
-      "sourceSha": "80b735c659ce9cafcd02fd313fedd6f7810923ca",
+      "runId": "46179090535",
+      "sourceSha": "c7452bd71e1e01f64479dbdd63cff0750fcf1f77",
       "variants": {
         "ios": {
-          "version": "2.1.5",
-          "tag": "ios-v2.1.5+1155-unsigned",
-          "runId": "45705529031",
-          "sourceSha": "80b735c659ce9cafcd02fd313fedd6f7810923ca",
+          "version": "2.2.0",
+          "tag": "ios-v2.2.0+1158-unsigned",
+          "runId": "46179090535",
+          "sourceSha": "c7452bd71e1e01f64479dbdd63cff0750fcf1f77",
           "downloads": [
             {
-              "name": "UniApp-ios-2.1.5-1155-simulator.zip",
-              "sha256": "61831bc675e2b9f25607a54851037ce5f9a8d664b9afee1d316d8ae3b28621bf",
+              "name": "UniApp-ios-2.2.0-1158-simulator.zip",
+              "sha256": "92fe0a95423acb97323a3e40bbad337cf384234ed4e104f7663fa65f8bb2bbc2",
               "os": "ios",
-              "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/download/ios-v2.1.5%2B1155-unsigned/UniApp-ios-2.1.5-1155-simulator.zip"
+              "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/download/ios-v2.2.0%2B1158-unsigned/UniApp-ios-2.2.0-1158-simulator.zip"
             },
             {
-              "name": "UniApp-ios-2.1.5-1155-unsigned.ipa",
-              "sha256": "7684e9488946e88e1a2a3ecf20e5d8e089fec0f6b930e70e652e22f2eadf803c",
+              "name": "UniApp-ios-2.2.0-1158-unsigned.ipa",
+              "sha256": "71c8b283f9ef2df8f74373a99bda29d25fcc926d0a3d032ae3bdcee58acd8a2d",
               "os": "ios",
-              "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/download/ios-v2.1.5%2B1155-unsigned/UniApp-ios-2.1.5-1155-unsigned.ipa"
+              "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/download/ios-v2.2.0%2B1158-unsigned/UniApp-ios-2.2.0-1158-unsigned.ipa"
             }
           ]
         }
