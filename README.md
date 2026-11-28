@@ -2,11 +2,11 @@
 
 UniApp è un progetto indipendente per accedere ai servizi universitari. Questo repository contiene il sito di distribuzione e il manifest degli aggiornamenti Android.
 
-Versione **2.1.6**, build **1187**.
+Versione **2.2.0**, build **1192**.
 
 ## Download Android
 
-- [arm64-v8a](https://github.com/Anto426-Project/uniapp-upstream/releases/download/v2.1.6%2B1187/androidApp-release.apk)
+- [arm64-v8a](https://github.com/Anto426-Project/uniapp-upstream/releases/download/v2.2.0%2B1192/androidApp-release.apk)
 
 Android e iOS hanno pubblicazioni indipendenti nelle GitHub Releases. Le IPA non firmate richiedono firma/provisioning.
 
@@ -14,12 +14,14 @@ Android e iOS hanno pubblicazioni indipendenti nelle GitHub Releases. Le IPA non
 
 ## Note di rilascio
 
-- **Statistiche e analisi carriera completamente riprogettate.** Nuova pagina Statistiche modulare con schede **Andamento**, **Simula** e **Obiettivo**, grafici Liquid Monet frameless interattivi (linea, ciambella e barre) e tre sottopagine dedicate per l’andamento temporale esame per esame, la distribuzione dei voti per fascia e l’analisi del peso CFU.
-- **Blocchi, righe e card espandibili uniformati in tutta l’app.** Standardizzati altezze, spaziature e componenti condivisi (`UniInsetGroup`, `UniInsetRow`, `UniBentoTile`) su Home, Didattica, Trasporti, Servizi, Biblioteca, Impostazioni e Aggiornamenti, utilizzando direttamente il componente nativo `LiquidExpandableCard` di Liquid Monet.
-- **Foto profilo preservata nel Badge digitale.** Risolta la race condition in `AcademicIdentityViewModel` (aggiornamenti non atomici dello stato che azzeravano `photoData` all’apertura) e aggiunto fallback immediato alla cache di `AccountAvatarStore`, così la foto resta sempre visibile nel tesserino anche offline.
-- **Versione banner aggiornamenti mai tagliata.** Spostato il padding nel contenitore di misura di `VersionText` e separato il suffisso pre-release (`-debug`, `-beta`, ecc.) in un badge capsule centrato sotto il numero di versione, così la versione hero resta centrata e leggibile senza troncamenti sia nel banner Aggiornamenti che in Info app.
-- **Sedi duplicate unificate in Rubrica.** Normalizzati i nomi delle città dei contatti rimuovendo sigle provincia (`(CB)`, `(IS)`), CAP iniziali e differenze di maiuscole, così varianti come «Campobasso» e «Campobasso (CB)» vengono raggruppate in una sola chip con il conteggio corretto.
-- **Liquid Monet SDK aggiornato alla versione 2.0.61.** Migrazione delle ultime 17 icone vettoriali locali in `LiquidIcons`, promozione di `LiquidExpressiveHeroFrame` e `LiquidEmptyState` allo standard Material 3 Expressive nell’SDK, nuovi grafici frameless personalizzabili e altezze normalizzate per `LiquidExpandableCard`.
+- **Migrazione completa alle API native UniMol 4.0.0 (`UniSDK 2.0.41`).** Abbandonate le vecchie API `/3_0` e lo scraping HTML dei trasporti in favore del protocollo nativo `/api/v1` con sessione Bearer, rinnovo automatico del token, streaming progressivo e gestione corretta delle risposte vuote su cancellazione prenotazioni, domande e invio questionari.
+- **Nuovo visualizzatore documenti nativo in-app (`Doc Engine SDK 1.0.5`).** Integrato il nuovo motore cross-platform Rust/KMP per aprire direttamente in app PDF e documenti Office (moduli abbonamento, quietanze tasse, avvisi e documenti d’Ateneo) sfruttando i font di sistema su Android e iOS, con condivisione e apertura esterna.
+- **Documenti d’Ateneo e Dettaglio Tasse con PagoPA.** Nuova schermata **Documenti** con ricerca in tempo reale, paginazione e ordinamento cronologico per data, e nuova schermata **Dettaglio Tassa** con codice avviso PagoPA copiabile, QR di pagamento, voci di dettaglio e apertura immediata della quietanza PDF.
+- **Trasporti rinnovati con Avvisi, Abbonamenti e Biglietto ridisegnato.** Aggiunte le sezioni dedicate per **Avvisi** e **Abbonamenti / Domanda** (con richiesta abbonamento e apertura modulo PDF), ridisegnata la card del biglietto fronte/retro con fermate di salita e arrivo separate, codice biglietto copiabile e rispetto del flag di cancellabilità della corsa.
+- **Notifiche Push e preferenze sincronizzate nel cloud.** Nuova schermata **Notifiche Push** nelle Impostazioni per gestire avvisi, promemoria e notifiche di posto liberato sui trasporti con sincronizzazione sul profilo.
+- **APK ridotto a ~11,3 MB e scanner QR Android nativo offline.** Sostituito su Android lo scanner ML Kit integrato con **CameraX + ZXing** (funzionante offline e senza Play Services, mantenendo intatta l’interfaccia Liquid Glass) e abilitata la compressione di librerie native e DEX, dimezzando il peso del pacchetto di installazione.
+- **Rifiniture UX, Rubrica e Liquid Monet SDK.** Filtrati automaticamente dalla Rubrica i contatti senza email o numero di telefono, allineati i controlli della Home e gli approfondimenti dei corsi, aggiornate le stringhe in tutte e dieci le lingue e integrati i nuovi miglioramenti di **Liquid Monet SDK 2.0.62** (leggibilità adattiva e nuovi componenti `LiquidBanner`, `LiquidSegmentedControl`, `LiquidFloatingToolbar`, `LiquidNumberField`, `LiquidPinPad` e `LiquidTagInput`).
+- **Nuovo accesso richiesto.** Per completare la migrazione alle API UniMol 4.0.0, al primo avvio di questa versione UniApp reimposta sessioni, cache e dati locali; i dati sul portale universitario restano invariati.
 
 ## Contenuto del repository
 
