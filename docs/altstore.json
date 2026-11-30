@@ -21,6 +21,15 @@
       "category": "education",
       "versions": [
         {
+          "version": "2.2.2",
+          "date": "2026-01-01",
+          "localizedDescription": "UniApp 2.2.2 per iOS (ios-v2.2.2+1162-unsigned).",
+          "downloadURL": "https://github.com/Anto426-Project/uniapp-upstream/releases/download/ios-v2.2.2%2B1162-unsigned/UniApp-ios-2.2.2-1162-unsigned.ipa",
+          "size": 25000000,
+          "sha256": "e863a3fabbe19b4230cca10e6ecdae09cad15402d52d2ff5821d93e78b7e7b42",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.2.1",
           "date": "2026-01-01",
           "localizedDescription": "UniApp 2.2.1 per iOS (ios-v2.2.1+1161-unsigned).",
