@@ -2,24 +2,24 @@
   "schema": 1,
   "platforms": {
     "android": {
-      "tag": "v2.2.1+1195",
-      "version": "2.2.1",
-      "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/tag/v2.2.1+1195",
+      "tag": "v2.2.2+1196",
+      "version": "2.2.2",
+      "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/tag/v2.2.2+1196",
       "signing": "release-key",
-      "runId": "46404009153",
-      "sourceSha": "622acf94f4ab43c19c281b958def67146d465fb9",
+      "runId": "46413950830",
+      "sourceSha": "73ec883b867df9ee296a70d8367112d6f67be996",
       "variants": {
         "android": {
-          "version": "2.2.1",
-          "tag": "v2.2.1+1195",
-          "runId": "46404009153",
-          "sourceSha": "622acf94f4ab43c19c281b958def67146d465fb9",
+          "version": "2.2.2",
+          "tag": "v2.2.2+1196",
+          "runId": "46413950830",
+          "sourceSha": "73ec883b867df9ee296a70d8367112d6f67be996",
           "downloads": [
             {
               "name": "androidApp-release.apk",
-              "sha256": "3f8989e661fa7e6df51f8993493b9359a0e3bff694b6a408a02302eb5fc5e3c9",
+              "sha256": "ba0887888bcd37de1809685546c74f0d7a959e71f2ed2578fe46b907e19a3cbf",
               "os": "android",
-              "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/download/v2.2.1%2B1195/androidApp-release.apk"
+              "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/download/v2.2.2%2B1196/androidApp-release.apk"
             }
           ]
         }
