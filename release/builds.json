@@ -352,5 +352,22 @@
         "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/download/ios-v2.2.2%2B1162-unsigned/UniApp-ios-2.2.2-1162-unsigned.ipa"
       }
     ]
+  },
+  {
+    "tag": "v2.2.3+1197",
+    "platform": "android",
+    "signing": "release-key",
+    "version": "2.2.3",
+    "sourceSha": "c525c109bbc99c47e51e8809743a3035860310b2",
+    "runId": "46863783895",
+    "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/tag/v2.2.3+1197",
+    "downloads": [
+      {
+        "name": "androidApp-release.apk",
+        "sha256": "1f87daa226ce9256d3baaa1631d1997c9febe3dd9bf7a3074f3263cb5bb66c05",
+        "os": "android",
+        "url": "https://github.com/Anto426-Project/uniapp-upstream/releases/download/v2.2.3%2B1197/androidApp-release.apk"
+      }
+    ]
   }
 ]
