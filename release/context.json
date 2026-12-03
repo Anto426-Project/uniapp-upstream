@@ -1,15 +1,15 @@
 {
   "platform": "android",
-  "versionName": "2.2.3",
-  "versionCode": 1197,
+  "versionName": "2.2.4",
+  "versionCode": 1199,
   "signing": "release-key",
   "schema": 1,
   "sourceRepository": "Anto426-Project/uniapp",
-  "sourceSha": "c525c109bbc99c47e51e8809743a3035860310b2",
-  "runId": "46863783895",
-  "runNumber": "197",
+  "sourceSha": "d631586daad8338ecfcb1563ada59ae656765639",
+  "runId": "47135890283",
+  "runNumber": "199",
   "files": {
-    "release/androidApp-release.apk": "1f87daa226ce9256d3baaa1631d1997c9febe3dd9bf7a3074f3263cb5bb66c05",
-    "release/output-metadata.json": "c881ef03668db68f2c7470ec76163dc804ce4bb6989d76bd3dc86556039752d9"
+    "release/androidApp-release.apk": "807f24d661dff4289d41a2c6756a51f38ad3e147eb4a3351c54dfdbea6f0cf5d",
+    "release/output-metadata.json": "50405db38c571ef30697cc2bc61d642038c0b684a6123f243249ddd8349f7c7b"
   }
 }

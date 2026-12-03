@@ -11,8 +11,8 @@
       "type": "SINGLE",
       "filters": [],
       "attributes": [],
-      "versionCode": 1197,
-      "versionName": "2.2.3",
+      "versionCode": 1199,
+      "versionName": "2.2.4",
       "outputFile": "androidApp-release.apk"
     }
   ],
